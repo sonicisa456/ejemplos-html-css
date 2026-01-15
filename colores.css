@@ -1,0 +1,44 @@
+div{
+    color: white;
+    width: 200px;
+    height: 200px;
+}
+
+/*palabra clave */
+#aplicacolor1{
+    background-color: red;
+}
+
+#aplicacolor2{
+    background-color: blue;
+}
+
+#aplicacolor3{
+    background-color: rgb(26, 252, 5);
+}
+
+#aplicacolor4{
+    background-color: hsl(250deg, 30%, 50%);
+}
+
+#aplicacolor5{
+    background-color: transparent;
+    background-color: aqua;
+    background-color: rgb(26, 252, 5, 0.8);
+
+    background: linear-gradient(90deg, blue, red);
+}
+
+#aplicacolor6{
+    background: radial-gradient(blue, green, red, orange);
+}
+
+#imagenCuadro{
+    width: 25%;
+    height: 50vh;
+
+    background: blue url(img/Captura\ de\ pantalla\ 2025-10-07\ 215438.png) no-repeat center;
+}
+
+
+

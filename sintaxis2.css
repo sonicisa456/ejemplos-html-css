@@ -1,0 +1,20 @@
+#contenedor p{
+    color: yellow;
+}
+
+#contenedor p:first-child{
+    color: blue;
+}
+
+#contenedor p:last-child{
+    color: brown;
+}
+
+
+/* COMENTARIOS */
+/* un item en especifico */
+/* even - pares; odd - impares */
+
+#contenedor p:nth-child(even){
+    color: lightgreen;
+}

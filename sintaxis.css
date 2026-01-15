@@ -1,0 +1,20 @@
+h1{
+    color: blueviolet;
+}
+
+p{
+    color: brown;
+}
+
+/* aplicar el estilo al que tenga el id de primer parrafo */
+#primerparrafo{
+    color: rgb(21, 238, 21);
+}
+
+.grupoparrafos{
+    color: blue;
+}
+
+h1:hover{
+    color: black;
+}

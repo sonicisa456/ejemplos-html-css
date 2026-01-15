@@ -1,0 +1,32 @@
+div{
+
+    background-color: lightblue;
+    width: 300px;
+    height: 300px;
+
+    max-width: 400px;
+    min-width: 300px;
+
+    max-height: 400px;
+    min-height: 300px;
+
+    /* PADDING*/
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+
+    padding: 60px; /* APLICA A LOS 4 LADOS DEL CUADRADO */
+    padding: 80px 60px 20px 35px;
+
+    /* BORDER */
+    border-top-width: 10px;
+    border-left-width: 20px;
+    border-right-width: 30px;
+    border-bottom-width: 20px;
+
+    border-color: black;
+    border-style: dashed;
+    border: 15px double gray;
+    border-radius: 30%;
+}

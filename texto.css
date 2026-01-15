@@ -1,0 +1,25 @@
+#contenedor p{
+    color: blue;
+}
+
+#contenedor p:first-child{
+    font-size: 17px;
+    font-weight: 300;
+}
+
+
+#contenedor p:nth-child(2){
+    font-style: italic;
+    cursor: pointer;
+}
+
+
+#contenedor p:last-child{
+    color: brown;
+}
+
+
+/* COMENTARIOS */
+/* un item en especifico */
+/* even - pares; odd - impares */
+
